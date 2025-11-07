@@ -1,0 +1,11 @@
+PS C:\Users\USER> & C:/Users/USER/AppData/Local/Programs/Python/Python313/python.exe "d:/sertifikat_part_2/cyber_project/impact_auth_policy_check_folder/my petra/scripts/check_rate_limit.py"
+Attempt 1: status=419
+Attempt 2: status=419
+Attempt 3: status=419
+Attempt 4: status=419
+Attempt 5: status=419
+Attempt 6: status=419
+Attempt 7: status=419
+Attempt 8: status=419
+Attempt 9: status=419
+Attempt 10: status=419

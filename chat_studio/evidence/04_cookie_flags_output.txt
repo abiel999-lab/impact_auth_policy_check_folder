@@ -1,0 +1,3 @@
+PS C:\Users\USER> & C:/Users/USER/AppData/Local/Programs/Python/Python313/python.exe "d:/sertifikat_part_2/cyber_project/impact_auth_policy_check_folder/chat studio/scripts/check_cookie_flags.py"
+Status: 419
+set-cookie : impact_a_i_session=eyJpdiI6IjhTazZwRDIySjUyWlhGcWlPalBIM0E9PSIsInZhbHVlIjoidjhyVW9WQTFxcktBd290ZktSMkRHZnRsNlBKZUxiOUtrekZHSHlHMmpsOFdkZWVReUt1MUJvUUdKZVI3S0k1akdORThubDhzTTJ6U3o0eFlTSW5qMVQ3cDVDT0RIUHhKczFmUFFaZmk5K3JHZUJEbzlmd21RT01CQjJRc2F4ZC8iLCJtYWMiOiJhMWRjYmY0OWJlYmMyNjMzYzM0NjJmNTAzNDM3MDU4OWYwNzBlNDc1OGY4Yjc4MGQwZDhkMTA2YmI0YTA2ZTYxIiwidGFnIjoiIn0%3D; expires=Thu, 18 Sep 2025 07:11:38 GMT; Max-Age=7200; path=/; secure; httponly; samesite=lax

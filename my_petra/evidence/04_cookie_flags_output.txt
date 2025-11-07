@@ -1,0 +1,3 @@
+PS C:\Users\USER> & C:/Users/USER/AppData/Local/Programs/Python/Python313/python.exe "d:/sertifikat_part_2/cyber_project/impact_auth_policy_check_folder/my petra/scripts/check_cookie_flags.py"
+Status: 419
+Set-Cookie : petra_christian_university_session=eyJpdiI6Ik1vMzRNOUtneWl6eXUydXBZUzdoUlE9PSIsInZhbHVlIjoiR2dRUG9yeHdrOFA0WmpwVG1pSWZUbkhUWG5ESkl4LytyRGpNdFpmTklDVWdzc2lSSE9BdW1ldS9jMzVhVTNRTG9TMmt3N0s2d2hQYVc0eGFmZkxIOXkzWHVOR28rT2w4Y1VBN1JvTFNxcE5ERXVzWTh5TVlqSmhSd0JsU2pDMFIiLCJtYWMiOiJiMzJiOWRmYzQ0Mjk4ZjdhZjdiZWRjZjg5ZWFkMWE4ZTMzOGIwODg0MzA2MDEyNGE0Y2NlNTkxMWRlNzBmMmFiIiwidGFnIjoiIn0%3D; expires=Wed, 17 Sep 2025 19:55:00 GMT; Max-Age=10800; path=/; secure; httponly; samesite=lax

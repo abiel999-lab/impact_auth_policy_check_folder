@@ -1,0 +1,8 @@
+c14210157@john.petra.ac.id 
+hash: $2y$12$mm1Ro/ZT2Tj7fTBX1McPpOBWZskLtyLqRf/nkt9f4HTnUXmKCjCe6 (bcrypt)
+
+efandaru@peter.petra.ac.id
+hash: $2y$12$TVyc2zV4Rwe8dU9O3AJy7u6D6VEunP3YpLH9xg/E/UW3bqzjOIisa (bcrypt)
+
+wilson@gmail.com
+hash: $2y$12$L/gkQRe5hY/iUr4oXC.upecVhajdNMsbLwS6SFQbSOXsKKFl2Lvdq (bcrypt)

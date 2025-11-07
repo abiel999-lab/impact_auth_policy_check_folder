@@ -1,0 +1,8 @@
+abielpasaribu@gmail.com
+hash: $2y$12$S81VojHsn13ykEVSQra7XOW6Riq9FNOuvg4kvSl/i282/.dQmnLHi (bcrypt)
+
+impact_test_user@gmail.com
+hash: $2y$10$92IXUNpkjO0rOQ5byMi.Ye4oKoEa3Ro9llC/.og/at2.uheWG/igi (bcrypt)
+
+studioimpactindonesia@gmail.com
+hash:$2y$12$RWo1Qd1eZT5EPfe7hgXZ8uhUd3JY81T.aFykL48MFNerTLS69Aeu. (bcrypt)
